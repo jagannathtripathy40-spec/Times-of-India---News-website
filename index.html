@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Times - Latest News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="top">
+        <h1>INDIA <span>TIMES</span></h1>
+        <p>India's Latest News & Updates</p>
+    </div>
+
+    <nav>
+        <a href="#" onclick="filterNews('All')">Home</a>
+        <a href="#" onclick="filterNews('India')">India</a>
+        <a href="#" onclick="filterNews('World')">World</a>
+        <a href="#" onclick="filterNews('Sports')">Sports</a>
+        <a href="#" onclick="filterNews('Technology')">Technology</a>
+        <a href="#" onclick="filterNews('Entertainment')">Entertainment</a>
+    </nav>
+</header>
+
+<section class="breaking">
+    <strong>BREAKING NEWS</strong>
+    <marquee>Welcome to India Times! Read the latest news and updates from India and around the world.</marquee>
+</section>
+
+<section class="hero">
+    <h2>Latest News & Headlines</h2>
+    <p>Stay informed. Stay updated.</p>
+
+    <input type="text" id="searchInput"
+        placeholder="Search news..."
+        onkeyup="searchNews()">
+</section>
+
+<main>
+    <h2 class="heading">Top Stories</h2>
+
+    <div class="news-container" id="newsContainer">
+
+        <article class="news-card" data-category="India">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600" alt="India">
+            <div class="content">
+                <span>India</span>
+                <h3>Discover the Beauty of India</h3>
+                <p>Explore India's culture, heritage and beautiful destinations.</p>
+                <button onclick="readMore('Discover the Beauty of India')">Read More</button>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="World">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600" alt="World">
+            <div class="content">
+                <span>World</span>
+                <h3>Global Cities and Development</h3>
+                <p>Explore important developments happening around the world.</p>
+                <button onclick="readMore('Global Cities and Development')">Read More</button>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="Sports">
+            <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=600" alt="Cricket">
+            <div class="content">
+                <span>Sports</span>
+                <h3>Cricket News and Updates</h3>
+                <p>Get cricket highlights and sports updates.</p>
+                <button onclick="readMore('Cricket News and Updates')">Read More</button>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="Technology">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Technology">
+            <div class="content">
+                <span>Technology</span>
+                <h3>Latest Technology Trends</h3>
+                <p>Discover new technology and digital innovations.</p>
+                <button onclick="readMore('Latest Technology Trends')">Read More</button>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="Entertainment">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600" alt="Entertainment">
+            <div class="content">
+                <span>Entertainment</span>
+                <h3>Entertainment Updates</h3>
+                <p>Discover movies, cinema and entertainment stories.</p>
+                <button onclick="readMore('Entertainment Updates')">Read More</button>
+            </div>
+        </article>
+
+        <article class="news-card" data-category="India">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600" alt="City">
+            <div class="content">
+                <span>India</span>
+                <h3>Indian City Life</h3>
+                <p>Explore modern cities and urban development in India.</p>
+                <button onclick="readMore('Indian City Life')">Read More</button>
+            </div>
+        </article>
+
+    </div>
+
+    <p id="noResults" style="display:none;">No news found!</p>
+</main>
+
+<footer>
+    <h2>INDIA TIMES</h2>
+    <p>Stay Updated With The Latest News</p>
+    <p>© 2026 India Times. Frontend Demo Project.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
